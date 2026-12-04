@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Chernor Bah 👋
 
-<!--
-**bahchernor884-ctrl/bahchernor884-ctrl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an aspiring web developer based in Freetown, Sierra Leone.
 
-Here are some ideas to get you started:
+## What I'm working on
+- 🌐 Building websites with HTML and CSS
+- 📚 Learning through freeCodeCamp
+- 💼 Creating websites for local businesses
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- **Pay Joy Mobile**: a business website with a team section and WhatsApp chat buttons
+- **City Stars Pharmacy**: a pharmacy website (in progress)
+
+## Skills
+HTML • CSS • JavaScript (learning) • VS Code • Git & GitHub
+
+## Contact
+📍 Freetown, Sierra Leone
+🔗 LinkedIn: https://www.linkedin.com/in/chernor-bah-ab9014407
